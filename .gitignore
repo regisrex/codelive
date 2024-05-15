@@ -17,8 +17,8 @@
 
 # Editor files
 .idea
-.vscode
 
 
 #environment variables
-.env
+config.bat
+node_modules
